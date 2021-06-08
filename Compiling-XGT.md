@@ -60,7 +60,7 @@ sudo apt-get install -y libboost-all-dev
 
 # Configure and build
 
-Then you can use CMake to configure and build.
+Then you can use rake commands to configure and build.
 
 ```sh
 # Set paths to libraries for building (OS X only)
