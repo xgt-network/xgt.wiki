@@ -1,5 +1,9 @@
 These instructions walk through the process of building XGT and it's dependencies.
 
+NOTE:: This document is being updated. Please check in with us on the discord in the mean time. 
+
+Debian script for installation on Ubuntu or other debs can be found [here](https://gist.github.com/obskein/fbfd8d87660297e8be7edf01921ab7a8).
+
 # Download
 
 Clone the repo:
@@ -40,22 +44,31 @@ pip3 install --user jinja2
 ## Ubuntu dependencies
 
 ```sh
-sudo apt-get update
 sudo apt-get install -y \
-    autoconf \
-    automake \
-    cmake \
-    g++ \
-    git \
-    libbz2-dev \
-    libsnappy-dev \
-    libssl-dev \
-    libtool \
-    make \
-    pkg-config \
-    python3 \
-    python3-jinja2
-sudo apt-get install -y libboost-all-dev
+     autoconf \
+     automake \
+     cmake \
+     g++ \
+     git \
+     libbz2-dev \
+     libsnappy-dev \
+     libssl-dev \
+     libtool \
+     make \
+     pkg-config \
+     python3 \
+     python3-jinja2 \
+     scrypt \
+     dnsutils \
+     ccache \
+     libboost-all-dev \
+     build-essential \
+     curl \
+     zlib1g-dev \
+     libreadline-dev \
+     libyaml-dev \
+     libxml2-dev \
+     libxslt-dev
 ```
 
 # Configure and build
