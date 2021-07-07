@@ -22,7 +22,7 @@
 9. `rake configure`
 
 10. `rake make`
-        - this will take 10-15 minutes
+	- this will take 10-15 minutes
 
 13. `XGT_WALLET=XGT-Wallet-Address MINING_THREADS=4 XGT_WIF=Your-XGT-Recovery-Private-Key XGT_RECOVERY_PRIVATE_KEY=Your-XGT-Recovery-Private-Key XGT_WITNESS_PRIVATE_KEY=Your-XGT-Recovery-Private-Key XGT_SEED_HOST=98.33.76.100:2001,xgt.rag.pub:2001,xgt2.rag.pub:2001,45.138.27.42:2001,68.129.31.2:2001,116.202.114.157:2001,195.201.167.19:2001 rake run`
 
